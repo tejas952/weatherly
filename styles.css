@@ -1,0 +1,38 @@
+:root{--bg:#0b1220;--card:#141d33;--text:#eaf0ff;--muted:#93a4c4;--accent:#5b8cff;--line:#243354}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#1b2c55,transparent),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:780px;margin:0 auto;padding:36px 18px 50px}
+h1{font-size:2.4rem;margin:0;letter-spacing:-1px}
+.sub,.muted{color:var(--muted)}
+.sub{margin:6px 0 24px}
+.search{display:flex;gap:8px;flex-wrap:wrap}
+input{flex:1;min-width:220px;background:#0e1730;border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--text);font-size:.95rem}
+input:focus{outline:none;border-color:var(--accent)}
+.btn{background:var(--accent);color:#fff;border:none;border-radius:12px;padding:12px 18px;font-weight:600;cursor:pointer}
+.btn.ghost{background:#1b2742;border:1px solid var(--line)}
+.recent{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.recent button{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:.8rem}
+.msg{margin-top:16px;color:#ff9b9b;min-height:20px}
+.content{margin-top:22px;display:grid;gap:16px}
+.hidden{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.current{display:grid;grid-template-columns:1fr auto;gap:10px}
+.current h2{margin:0;font-size:1.5rem}
+.temp-row{display:flex;align-items:center;gap:8px}
+.icon{font-size:3rem}
+.temp{font-size:3.4rem;font-weight:700}
+.unit{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:10px;padding:6px 10px;cursor:pointer;height:fit-content}
+.desc{grid-column:1/-1;margin:0;color:var(--muted);text-transform:capitalize}
+.details{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:8px}
+.details div{background:#0e1730;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.details span{display:block;font-size:.72rem;color:var(--muted)}
+.details strong{font-size:1.05rem}
+.forecast h3{margin:0 0 14px;font-size:1rem;color:var(--muted)}
+.days{display:grid;gap:8px}
+.day{display:grid;grid-template-columns:90px 40px 1fr 70px;align-items:center;gap:10px;padding:10px 12px;background:#0e1730;border:1px solid var(--line);border-radius:12px}
+.day .bar{height:8px;background:#243354;border-radius:99px;overflow:hidden}
+.day .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#42d3a4)}
+.day small{color:var(--muted);text-align:right}
+footer{margin-top:28px;text-align:center;color:var(--muted);font-size:.8rem}
+footer a{color:var(--accent)}
+@media(max-width:560px){.current{grid-template-columns:1fr}.details{grid-template-columns:repeat(2,1fr)}.day{grid-template-columns:70px 32px 1fr 56px}}
